@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>JEE Mock Analyzer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+   <h1>JEE Mock Analyzer</h1>
+
+<input type="number" id="physics" placeholder="Physics Marks">
+
+<br><br>
+
+<input type="number" id="chemistry" placeholder="Chemistry Marks">
+
+<br><br>
+
+<input type="number" id="maths" placeholder="Maths Marks">
+
+<br><br>
+
+<button onclick="analyzeTest()">
+    Analyze
+</button>
+
+<p id="output"></p>
+<h2>Test History</h2>
+
+<ul id="history"></ul>
+<h2>Progress Graph</h2>
+
+<div id="graph"></div>
+<button onclick="clearHistory()">
+    Clear History
+</button>
+</div>
+<script src="script.js"></script>
+
+
+</html>
